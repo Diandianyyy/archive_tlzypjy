@@ -984,6 +984,33 @@ Name: TrollOpen 无根（免授权）
 Author: 一刀
 
 Package: com.codex.ccplayer
+Architecture: iphoneos-arm64
+Version: 1.7.599
+Section: 实用工具
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.codex.ccplayer_1.7.599_iphoneos-arm64_ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069.deb
+Size: 4309704
+MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
+SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
+SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
+SHA512: b57a633d04db5c7b6237588dac62100a00d5abcddc099aca12186bc1f7d760a3f9f0cc1cb8f73d6b144f1008de9aa31df1e99d80bb869018386dbdb1fe9764f1
+Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。
+  【核心功能】
+  - 模块布局：自定义封面、标题、歌词、进度条的位置与尺寸，支持 3x2 与 4x2 两种规格
+  - 封面遮罩：内置 Canvas、CircleRadius、Default、DiscAlt2、Faded、HalfDisc、Radius、Rose 等多套遮罩，可导入自制素材
+  - 显示项开关：专辑图、歌词、进度条、专辑进度环、暂停/无后台时隐藏按钮、不放歌时显示按钮
+  - 触觉反馈、自动日志收集、外观自定义、背景与素材
+  - 配置管理：一键导出 / 导入配置，可回娘胎重造（重置为默认）
+  【使用说明】
+  - 设置路径：设置 → cc播放器设置
+  - 需配合 Apple Music / 正在播放的音乐使用，控制中心添加「音乐」模块后才会显示效果
+  - 本版为 1.7.599 无根版（arm64），支持 iOS 14.0 及以上
+Name: CC 播放器（免授权）
+Author: 夜辰
+
+Package: com.codex.ccplayer
 Architecture: iphoneos-arm64e
 Version: 1.7.226-1
 Section: 实用工具
@@ -1944,6 +1971,32 @@ Name: CopylogX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.copylogx_1.2-3_iphoneos-arm64e_ecbe2e9b470a7f7c4f2d064d283cf556666dc43a99757ddb12b13811fedc4c45.deb
+Size: 261416
+MD5sum: d3f2c1fde62593c26f809da4bc472678
+SHA1: b68f0dbd2446c5460753d3ac737f9c76be5a556d
+SHA256: ecbe2e9b470a7f7c4f2d064d283cf556666dc43a99757ddb12b13811fedc4c45
+SHA512: 31614e3952231a5f1a68ae5a8a181e86756c36632a72ba81b8100b7e7fc3620025663c2a2d625c1304032c8058434b3f0bab414303f81d0ed101b34bc85d54fe
+Description: 剪贴板与复制历史面板插件，从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏。
+  【记录面板】记录条数上限、备注方式与显示、收藏夹与收藏/分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、阴影、毛玻璃强度、分类按钮间距，以及最小上滑距离/速度、最大横向偏移
+  【复制反馈】复制成功的提示音与震动，面板呼出震动
+  【内容保存】保存文本、图像、文件，支持文件重命名、文件发送时显示原名，显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-3 为隐根版（arm64e），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+
 Package: com.wkk.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 1.1-0-arm64e
@@ -2019,6 +2072,33 @@ Name: KeyboardX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e_2205d0b35aa6255aa49dbb3b4d301022fb553ec910eeab4fd63893e1c67426b7.deb
+Size: 75354
+MD5sum: 4c5ee5467665d6a9d13d76856748cf06
+SHA1: 90892cd8c0b6b74574245295040a58d90d21d691
+SHA256: 2205d0b35aa6255aa49dbb3b4d301022fb553ec910eeab4fd63893e1c67426b7
+SHA512: f9527e748a3c0a5a08275d5e4fc646c880c78d40d51a16d57753585696518f3c5555195ad217055b9b517d9ddeb85f718efe46b9da49a684923a17643e38c371
+Description: 键盘外观与手感自定义插件，覆盖系统输入法与微信、搜狗、百度、讯飞、豆包等第三方输入法。
+  【原生输入法】键帽放大数值、系统键盘圆角、下滑关闭键盘、敲击震动反馈、隐藏敲击阴影与候选词高亮、隐藏竖线/倒三角、隐藏九宫格分割线、修复 SwipeExtenderX 闪退
+  【候选词渐变】可分别设置起始与末尾颜色，原生输入法、微信、搜狗/百度/讯飞/豆包输入法各自独立
+  【微信输入法】微信键盘圆角、隐藏候选词高亮、隐藏微信输入法 logo
+  【全输入法通用】丝滑光标、隐藏地球与听写键、全输入法外部圆角、降低键盘底部高度（0～100）、自定义键盘背景颜色（浅色/深色分别设置）
+  数值填 0 表示关闭该项；已弹出的键盘可能需要收起后重新呼出才生效
+  【使用说明】
+  - 设置路径：设置 → KeyboardX
+  - 本版 1.2-2end 为隐根版（arm64e）
+Name: KeyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.keyboardx.json
+
 Package: com.wkk.onestepx
 Architecture: iphoneos-arm64e
 Version: 1.1-0
@@ -2054,6 +2134,36 @@ Description: cool
 Name: SystemX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64e/com.wkk.systembox_1.5-8end_iphoneos-arm64e_fa2ce1fcebf41f59402d15daf2aebba6ca4fcedb6b3de820a063899d3c9fac3c.deb
+Size: 591932
+MD5sum: cc3e01b23a24b0ba3b9589e8becad290
+SHA1: 8865739b52ddd33a1669d9be07f456b3f7c78931
+SHA256: fa2ce1fcebf41f59402d15daf2aebba6ca4fcedb6b3de820a063899d3c9fac3c
+SHA512: be5235a56250f376b104496b8b3913d46f4488c83f5f47d9575e34404b4c78f6b72583a06424f4d7337151717ac43ca9a0dfb03a46b7b090e36529fd261da3b7
+Description: wkk 的系统美化合集插件，把时间日期、锁屏时钟、桌面、相册等系统界面项集中到一个面板里开关调整。
+  【时间日期】时间与日期的格式、字号、粗细、整体上下偏移，可单独开关锁屏英文日期与锁定大字时间
+  【锁屏时钟】炫彩渐变或自定义颜色，字重、放大倍数、字体宽高与圆润程度，隐藏「通知中心」等字样
+  【桌面】文件夹 4×4、文件夹预览图标大小、保存图标布局、角标美化、桌面文字颜色、Dock 高斯/超清阴影、液态玻璃 Dock、图标阴影与缩放、批量更换图标与异形图标
+  【桌面功能】长按桌面一键清后台（可设白名单、不杀正在播放的 App）、iPad 卡片后台与悬浮 Dock、双击桌面锁屏、双指双击清通知，桌面四角上下滑可分别呼出控制中心/通知中心
+  【常规功能】通知不亮屏、静音小图标、5GA、连接 VPN 变色、运行指示点、伪装电量、透明 Dock 背景、Dock 五图标、自动解锁 Face ID、以 iPad 形式打开 App、退出回灵动岛、3D Touch 加速、锁屏底部圆角
+  【禁用与隐藏】禁用负一屏、资源库、桌面下拉搜索、状态栏下滑、锁屏左滑相机等；隐藏锁屏手电筒/相机、Home Bar、各类角标、桌面图标名称与文字阴影、低电量与充电提醒
+  【相册】隐藏年月日、底部搜索、为你推荐、滑动条、文件夹与人物地点，允许全选、超大缩放、跳过删除确认
+  【使用说明】
+  - 设置路径：设置 → SystemX
+  - 本版 1.5-8end 为隐根版（arm64e）；与 com.wkk.clockglass 冲突，装前先卸载 ClockGlass
+Name: SystemX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.systembox.json
 
 Package: com.wkk.wechatx
 Architecture: iphoneos-arm64
@@ -2192,6 +2302,29 @@ Name: 微信净化 2026.04
 icon: https://TrollStoreX.Github.io/sileodepiction/WechatPure/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/WechatPure/js.json
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 2.5.1-17
+Section: Packaging
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/iphoneos-arm64e/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e_5c951c5588459d9dec97bf6e193c52808cd59dc5c80d8966ea963786b93d7dcb.deb
+Size: 3509592
+MD5sum: d37800abc8c249483104c7d7df7bfbda
+SHA1: e83150b68919e1bbedbc7a259e56bd711a67a576
+SHA256: 5c951c5588459d9dec97bf6e193c52808cd59dc5c80d8966ea963786b93d7dcb
+SHA512: 28ad909c80e7670999099ef5c3084cffaae0c69c2b7fb4d48ec435de6e56c058e2a34754863c7c6ce0a7746cba0af034fc00d8e1d26a932bfa6a9c002baab9e3
+Description: Sileo 增强版 2.5.1-17，现代化 APT 包管理前端，用于浏览、搜索、安装与管理越狱插件与系统包。
+  【说明】
+  - 包名 org.coolstar.sileo 保持不变，安装后直接覆盖/升级原 Sileo，桌面图标与应用数据保留
+  - 架构 iphoneos-arm64e，仅支持 A12 及以上机型与 arm64e 无根（palera1n rootless / Dopamine 等）环境
+  - 依赖 apt / dpkg / coreutils / libzstd1 等，未做改动，安装时由 Sileo 自行补齐
+  - 已内置简体中文界面
+Name: Sileo（增强版）
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/org.coolstar.sileo.json
+
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
@@ -2238,6 +2371,34 @@ Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实�
   【使用说明】
   - 设置路径：设置 → swipedeck 快捷助手
   - 从屏幕底部右侧上滑即可唤出面板，首次使用建议先在「面板配置」里调整触发区域
+  - 支持 iOS 15.0 及以上，arm64 无根环境
+Name: swipedeck-快捷助手（免授权）
+Author: zooah212
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
+
+Package: xyz.cypwn.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.8-26k
+Section: 实用工具
+Maintainer: CyPwn
+Filename: debs/iphoneos-arm64/xyz.cypwn.swipedeck_0.6.8-26k_iphoneos-arm64_41d4f5ded5707a8d0cf64c86aeaa469482c671b9d33ea0cb13602ecdb74ef594.deb
+Size: 2548644
+MD5sum: dd4e6bfa020577224985815ea386d2ff
+SHA1: 34fd102429e9712c30137da405fe626fa4a3a3e1
+SHA256: 41d4f5ded5707a8d0cf64c86aeaa469482c671b9d33ea0cb13602ecdb74ef594
+SHA512: 26fc81cc7fadd16a765ee4e6185b009bf99c24c875297c70025c8b8973dbe93f95dfb7978b30aa2d7a931a2597a5cb397625676940f6b3b4a7729807cb257c31
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义；本版新增中文界面与来电接听扬声器按钮。
+  【核心功能】
+  - 快捷面板：自定义按钮（Respring、微信/支付宝付款、锁屏、计算器、常用 App），可设触发区域、唤起方式、锁屏禁用
+  - 面板外观：深色/玻璃/GlassPro 三种主题，渐变预设、背景图或背景视频与背景音、圆角、高度、布局、动画时长与音效均可调
+  - 区域手势：状态栏左右、屏幕中区与底区、桌面与锁屏的双击/三击/长按，双指三指长按、捏合、图标滑动、摇一摇
+  - 实体键：电源键、静音键、音量上下键、Action 按钮、AirPods 按压，支持单击/双击/三击/长按分别绑定
+  - 增强功能：来电接听并自动开扬声器、截图隐藏状态栏、屏蔽截图检测、跳过照片删除确认、无限照片缩放、关闭快门声、全屏相机、OLED 黑键盘、杜绝第三方 App 自建相册、下拉清空通知中心、面板宠物、节日烟花、VPN 指示
+  - 定时任务、事件监听、配置备份与恢复
+  【使用说明】
+  - 设置路径：设置 → swipedeck 快捷助手（本版已内置简体中文）
+  - 从屏幕底部右侧上滑唤出面板，建议先在「面板配置」里确认触发区域
   - 支持 iOS 15.0 及以上，arm64 无根环境
 Name: swipedeck-快捷助手（免授权）
 Author: zooah212
